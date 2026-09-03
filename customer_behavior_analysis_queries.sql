@@ -2,7 +2,7 @@
 /*
 ==============================================================
 Retail Customer Behavior Analysis - SQL Queries
-Author: Tanmay Shukla
+Author: Tanvi Pandey
 
 Description:
 This SQL script contains business analysis queries used to
